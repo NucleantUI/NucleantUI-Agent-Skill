@@ -15,7 +15,7 @@ What changed in the port:
 
 - Every view is declared with `@View`, including the rules for hand-written initializers and `_viewID`.
 - Rules for SwiftUI API that NucleantUI does not have were removed or replaced, and NucleantUI's own differences (`SystemTray`, `renderImage`, `RasterImage`, SVG icons, `Double` geometry) were added.
-- New references cover cross-platform capability types, Foundation off Darwin, Skia on Vulkan, `ThorCanvas`, PyShader shaders, and work on NucleantUI itself.
+- New references cover cross-platform capability types, Foundation off Darwin, Skia on Vulkan, `ThorCanvas`, PySpirv shaders, and work on NucleantUI itself.
 - Performance guidance uses NucleantUI's own tracing and how it compares view inputs.
 
 
@@ -65,7 +65,7 @@ You can also trigger the skill using natural language:
 | `data.md` | `@Observable` models, `@State`, bindings, identity |
 | `navigation.md` | `NavigationStack`, toolbars, popovers, context menus |
 | `platforms.md` | cross-platform capability types, per-platform files, Foundation off Darwin |
-| `rendering.md` | Skia on Vulkan, `ThorCanvas`, PyShader shaders, textures |
+| `rendering.md` | Skia on Vulkan, `ThorCanvas`, PySpirv shaders, textures |
 | `design.md` | consistent styling, stable text, mouse and touch, light and dark |
 | `resizability.md` | resizable windows and safe areas |
 | `accessibility.md` | what applies before NucleantUI has an accessibility API |

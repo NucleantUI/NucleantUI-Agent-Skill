@@ -19,7 +19,7 @@
 
 ## Shaders
 
-- Write shaders in [PyShader](https://github.com/NucleantUI/PyShader), Python syntax compiled straight to SPIR-V. Compile them at build time with its build plugin, listing each `.py` in a `pyshader.toml`, or at run time with `PyShaderFunction` from NucleantUI_PyShader. Run a compiled module with `SpirvFunction`, whose input is listed in a builder block or is a `ShaderInput` model that packs itself. Do not write `ShaderFunction` source strings for new shaders.
+- Write shaders in [PySpirv](https://github.com/NucleantUI/PySpirv), Python syntax compiled straight to SPIR-V. Compile them at build time with its build plugin, listing each `.py` in a `pyspirv.toml`, or at run time with `PySpirvFunction` from NucleantUI_PySpirv. Run a compiled module with `SpirvFunction`, whose input is listed in a builder block or is a `ShaderInput` model that packs itself. Do not write `ShaderFunction` source strings for new shaders.
 - `Shader`, `.shader(_:)`, and a `RenderTexture`'s `shader(_:)` are generic over `ShaderProtocol`. Keep them generic; do not erase shader types.
 - The set of argument names and kinds is part of the compiled pipeline. Keep it stable and vary the values.
 - A shader that reads neither the clock nor the pointer is dispatched once, and again only when its input changes; one that does runs every frame. Do not read the clock in a shader that does not animate.

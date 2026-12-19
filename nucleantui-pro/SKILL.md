@@ -125,7 +125,7 @@ End of example.
 - `references/performance.md` - optimizing NucleantUI code, and measuring it.
 - `references/performance-plus.md` - deeper restructuring to narrow what views depend on, reserved for deep performance reviews or diagnosed performance issues.
 - `references/platforms.md` - cross-platform capability types, Foundation off Darwin, and per-platform files.
-- `references/rendering.md` - Skia on Vulkan, `ThorCanvas`, PyShader shaders, and rendering views to images.
+- `references/rendering.md` - Skia on Vulkan, `ThorCanvas`, PySpirv shaders, and rendering views to images.
 - `references/resizability.md` - changing window sizes, adaptive layouts, and safe areas.
 - `references/swift.md` - tips on writing modern Swift code, including using Swift Concurrency effectively.
 - `references/views.md` - `@View`, view structure, composition, and animation.
